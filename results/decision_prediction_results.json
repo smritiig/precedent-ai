@@ -1,0 +1,6 @@
+{
+  "n_cases": 30,
+  "accuracy_no_rag": 0.5333333333333333,
+  "accuracy_with_rag": 0.7,
+  "improvement": 0.16666666666666663
+}

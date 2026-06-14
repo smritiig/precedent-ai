@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large/generated data
+chroma_db/
+*.sqlite3
+data/precedent_ai_chunks_embedded.csv
+
+# Logs
+*.log

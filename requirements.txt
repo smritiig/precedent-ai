@@ -1,0 +1,8 @@
+streamlit
+chromadb
+numpy
+openai
+rank-bm25
+pandas
+tqdm
+python-dotenv
